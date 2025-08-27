@@ -2,11 +2,11 @@
 # Uses a very simple create new tunnel script and returns with a printed out url  for ease of connection
 # created by Dawn Balaschak May 28th, 2025
 
-
+# important imports
 import subprocess
 import time
 import logging
-import re  # Import the regular expression module
+import re  
 
 #Configures the logging module
 # stores in a .log file for regex finding
